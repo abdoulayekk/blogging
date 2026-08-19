@@ -1,0 +1,13 @@
+.env
+.env.*
+*.sqlite3
+*.db
+*.sql
+vendor/
+node_modules/
+media/
+uploads/
+*.log
+*.pem
+*.key
+__pycache__/
